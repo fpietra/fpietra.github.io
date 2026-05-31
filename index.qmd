@@ -1,0 +1,49 @@
+---
+title: "Francesca Pietracaprina"
+subtitle: "<span class='job-tag'>Senior Software Engineer & Quantum Physicist</span>"
+image: images/image.png
+about:
+  template: trestles
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/francesca-pietracaprina/
+    - icon: google
+      text: Google Scholar
+      href: https://scholar.google.it/citations?user=6IByG08AAAAJ&hl=en
+    - icon: github
+      text: GitHub
+      href: https://github.com/fpietra
+---
+
+I am a physicist and scientific software engineer with 10+ years of experience in research and software development. My main research interests are disorder and thermalization in quantum systems. I specialize in computational physics methods, including high-performance computing.
+
+<div class="skills-section">
+
+<div class="skills-group skills-group--research">
+<div class="skills-group__label">Interests</div>
+<div class="skills-tags">
+<span class="skill-tag">Quantum Computing</span>
+<span class="skill-tag">Quantum Many-Body Physics</span>
+<span class="skill-tag">Many-body Localization</span>
+<span class="skill-tag">Disorder</span>
+<span class="skill-tag">Thermalization</span>
+<span class="skill-tag">Entanglement</span>
+<span class="skill-tag">High-performance computing</span>
+<span class="skill-tag">Python</span>
+<span class="skill-tag">C++</span>
+</div>
+</div>
+
+</div>
+
+## Highlights from my CV
+
+I am currently a senior software engineer at [Algorithmiq](https://algorithmiq.fi/), a startup developing quantum algorithms for life sciences.  I primarily do product development, while also contributing to our research in quantum computing. My work spans from research‑driven prototypes to externally available products deployed on cloud and HPC systems alike.
+
+I previously held research and teaching positions at [Trinity College Dublin](https://www.tcd.ie/) (2020–2023, visiting researcher since 2024), [Laboratoire de Physique Théorique](http://www.lpt.ups-tlse.fr/) (IRSAMC, Université Paul Sabatier) in Toulouse (2018–2019), and [Università di Roma La Sapienza](http://www.phys.uniroma1.it/fisica/) in Rome (2016–2017).
+
+I obtained my PhD in [Statistical Physics](http://www.sissa.it/statistical) in 2015 at [SISSA](http://www.sissa.it/) (Trieste, Italy) with long-term visitor affiliations at [ICTP](https://www.ictp.it/) and [INFN](https://www.ts.infn.it/), and with secondments at [Princeton University](https://pcts.princeton.edu/pcts/) and the [Graduate Center](https://www.gc.cuny.edu/) of the City University of New York.
+
+I speak Italian (native speaker), English (advanced) and French (intermediate).
+

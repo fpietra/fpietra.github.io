@@ -1,0 +1,70 @@
+---
+title: "Outreach"
+---
+
+## Media & Public Engagement
+
+### Panel discussion at Lindau Nobel Laureate Meeting
+
+Potential and Hype in Quantum Technology: Where Are We Headed?
+
+*Jul 2024*
+
+<iframe src="https://mediatheque.lindau-nobel.org/embed/42172" allowfullscreen scrolling="no" allowTransparency="true" allow="picture-in-picture" frameborder="0" style="aspect-ratio: 16/9; width: 100%;"></iframe>
+
+---
+
+### Interview for "Decode Quantum"
+
+Decode Quantum, Episode 76 — with Caroline Tornow, Francesca Pietracaprina, Yaroslav Herasymenko and Adam Shaw
+
+*Jul 2024*
+
+<iframe src="https://share.transistor.fm/e/81a1cab9" width="100%" height="180" frameborder="0" scrolling="no" seamless="true"></iframe>
+
+---
+
+### Flash presentation at ESOF 2018, Toulouse
+
+*Jul 2018*
+
+{{< video https://www.youtube.com/embed/qQEE6OgEj9M >}}
+
+---
+
+### Falling Walls Lab
+
+*Sep 2020*
+
+{{< video https://www.youtube.com/embed/OxRxPyd886w >}}
+
+---
+
+### Interview for Pythagoras' Trousers, Radio Cardiff
+
+*Aug 2018*
+
+<iframe width="100%" height="120" src="https://www.mixcloud.com/widget/iframe/?feed=https%3A%2F%2Fwww.mixcloud.com%2Fpythagoras_trousers%2Fpythagoras-trousers-episode-413-alzheimers-nutrition-south-east-asian-population-video-gps%2F&hide_cover=1" frameborder="0" allow="encrypted-media; fullscreen; autoplay; idle-detection; speaker-selection; web-share;" sandbox="allow-popups allow-scripts allow-same-origin allow-presentation"></iframe>
+
+---
+
+### Interview for Media INAF TV at ESOF, Toulouse *(in Italian)*
+
+*Jul 2018*
+
+{{< video https://www.youtube.com/embed/bUAQ1aTsaKw >}}
+
+---
+
+
+### Interview for Toulouse Municipality
+
+*Jul 2018*
+
+
+
+## Content Creation
+
+**[SISSA StatPhys](https://www.statphys.sissa.it/)** *(2012–2015)*
+
+**[Il Dispensatore](https://dispensatore.wordpress.com/miniguida-a-latex/)** *(2008–2011)*

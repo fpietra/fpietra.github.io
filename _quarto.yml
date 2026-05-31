@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Francesca Pietracaprina"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: publications.qmd
+        text: Publications
+      - href: outreach.qmd
+        text: Outreach
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/francesca-pietracaprina/
+      - icon: google
+        href: https://scholar.google.it/citations?user=6IByG08AAAAJ&hl=en
+      - icon: github
+        href: https://github.com/fpietra
+  page-footer:
+    center: "© 2026 Francesca Pietracaprina"
+
+format:
+  html:
+    theme: darkly
+    css: styles.css
+    toc: false

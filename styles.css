@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@600;700;800&display=swap');
+
+/* === Color palette from original site === */
+:root {
+    --accent-teal: #00d4b8;
+    --accent-orange: #f59c00;
+    --bg-card: #00221dc9;
+    /* --bg-card: rgba(24, 28, 34, 0.95); */
+}
+
+/* === Tiled background === */
+body {
+    background-image: url('images/background.png');
+    background-repeat: repeat;
+    background-attachment: fixed;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+    font-family: 'Syne', sans-serif;
+    letter-spacing: -0.01em;
+}
+
+/* === Main content card === */
+#quarto-content,
+.quarto-container {
+    background-color: var(--bg-card);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    border-radius: 6px;
+    padding: 2rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* === Navbar === */
+.navbar {
+    background-color: #00463c !important;
+    border-bottom: 3px solid var(--accent-teal);
+}
+
+.navbar-brand {
+    color: var(--accent-teal) !important;
+    font-weight: 700;
+}
+
+.nav-link:hover {
+    color: var(--accent-orange) !important;
+}
+
+/* === Headings === */
+h1 {
+    color: var(--accent-teal);
+    font-weight: 700;
+}
+
+h2 {
+    color: var(--accent-orange);
+    font-weight: 600;
+    border-bottom: 1px solid var(--accent-orange);
+    padding-bottom: 0.2rem;
+    margin-top: 1.8rem;
+}
+
+h3 {
+    font-weight: 600;
+}
+
+/* === Links === */
+a {
+    color: var(--accent-teal);
+}
+
+a:hover {
+    color: var(--accent-orange);
+}
+
+/* === Publication list === */
+.content ul li,
+#quarto-document-content ul li {
+    margin-bottom: 0.9rem;
+}
+
+/* === About page image === */
+.about-entity img {
+    max-width: 200px;
+    border: 3px solid var(--accent-teal);
+}
+
+/* === Skills boxes === */
+.skills-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin: 1rem 0 1.4rem;
+}
+
+.skills-group {
+    border-radius: 6px;
+    padding: 0.85rem 1.1rem;
+    border-left: 4px solid;
+}
+
+.skills-group--research {
+    background: rgba(0, 212, 184, 0.08);
+    border-color: var(--accent-teal);
+}
+
+.skills-group--tech {
+    background: rgba(245, 156, 0, 0.08);
+    border-color: var(--accent-orange);
+}
+
+.skills-group__label {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.55rem;
+    opacity: 0.7;
+}
+
+.skills-group--research .skills-group__label {
+    color: var(--accent-teal);
+}
+
+.skills-group--tech .skills-group__label {
+    color: var(--accent-orange);
+}
+
+.skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.skill-tag {
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.25em 0.7em;
+    border-radius: 3px;
+    white-space: nowrap;
+}
+
+.skills-group--research .skill-tag {
+    background: rgba(0, 212, 184, 0.15);
+    color: var(--accent-teal);
+    border: 1px solid rgba(0, 212, 184, 0.35);
+}
+
+.skills-group--tech .skill-tag {
+    background: rgba(245, 156, 0, 0.15);
+    color: var(--accent-orange);
+    border: 1px solid rgba(245, 156, 0, 0.35);
+}
+
+/* === Footer === */
+.nav-footer {
+    border-top: 1px solid var(--accent-teal);
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* === Job title tag === */
+.job-tag {
+    display: inline-block;
+    background-color: var(--accent-orange);
+    color: #000;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.3em 0.8em;
+    border-radius: 3px;
+}
