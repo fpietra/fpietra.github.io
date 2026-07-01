@@ -2,19 +2,19 @@
 title: "[Publications](https://scholar.google.it/citations?user=6IByG08AAAAJ&hl=en)"
 ---
 
-*Last update: 2026-06-01*
+*Last update: 2026-07-01*
 
 **[Dynamical simulations of many-body quantum chaos on a quantum computer](https://www.nature.com/articles/s41567-025-03144-9)**\
   Laurin E Fischer and Matea Leahy and Andrew Eddins and Nathan Keenan and Davide Ferracin and Matteo AC Rossi and Youngseok Kim and Andre He and Francesca Pietracaprina and Boris Sokolov and Shane Dooley and Zoltán Zimborás and Francesco Tacchino and Sabrina Maniscalco and John Goold and Guillermo García-Pérez and Ivano Tavernelli and Abhinav Kandala and Sergey N Filippov\
-  *Nature Physics* — 2026 — Citations: 39
+  *Nature Physics* — 2026 — Citations: 42
 
 **[Identifying vegetation patterns for a qualitative assessment of land degradation using a cellular automata model and satellite imagery](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.110.024136)**\
   Hediye Yarahmadi and Yves Desille and John Goold and Francesca Pietracaprina\
-  *Physical Review E* — 2024 — Citations: 3
+  *Physical Review E* — 2024 — Citations: 4
 
 **[Extensive multipartite entanglement from su (2) quantum many-body scars](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.129.020601)**\
   Jean-Yves Desaules and Francesca Pietracaprina and Zlatko Papić and John Goold and Silvia Pappalardi\
-  *Physical Review Letters* — 2022 — Citations: 81
+  *Physical Review Letters* — 2022 — Citations: 82
 
 **[Hilbert-space fragmentation, multifractality, and many-body localization](https://www.sciencedirect.com/science/article/pii/S0003491621001081)**\
   Francesca Pietracaprina and Nicolas Laflorencie\
@@ -26,7 +26,7 @@ title: "[Publications](https://scholar.google.it/citations?user=6IByG08AAAAJ&hl=
 
 **[Probing many-body localization in a disordered quantum dimer model on the honeycomb lattice](https://www.scipost.org/10.21468/SciPostPhys.10.2.044?acad_field_slug=politicalscience)**\
   Francesca Pietracaprina and Fabien Alet\
-  *SciPost Physics* — 2021 — Citations: 29
+  *SciPost Physics* — 2021 — Citations: 30
 
 **[Many-body localization in a disordered quantum dimer model on the honeycomb lattice](https://ui.adsabs.harvard.edu/abs/2021APS..MARR27013P/abstract)**\
   Francesca Pietracaprina and Fabien Alet\
@@ -34,7 +34,7 @@ title: "[Publications](https://scholar.google.it/citations?user=6IByG08AAAAJ&hl=
 
 **[Anderson transition on the Bethe lattice: an approach with real energies](https://iopscience.iop.org/article/10.1088/1751-8121/ab56e8/meta)**\
   Giorgio Parisi and Saverio Pascazio and Francesca Pietracaprina and Valentina Ros and Antonello Scardicchio\
-  *Journal of Physics A: Mathematical and Theoretical* — 2020 — Citations: 74
+  *Journal of Physics A: Mathematical and Theoretical* — 2020 — Citations: 76
 
 **[Logarithmic growth of local entropy and total correlations in many-body localized dynamics](https://quantum-journal.org/papers/q-2020-04-02-250/)**\
   Fabio Anza and Francesca Pietracaprina and John Goold\
@@ -42,7 +42,7 @@ title: "[Publications](https://scholar.google.it/citations?user=6IByG08AAAAJ&hl=
 
 **[Shift-invert diagonalization of large many-body localizing spin chains](https://www.scipost.org/SciPostPhys.5.5.045/pdf)**\
   Francesca Pietracaprina and Nicolas Macé and David J Luitz and Fabien Alet\
-  *SciPost Phys.* — 2018 — Citations: 158
+  *SciPost Phys.* — 2018 — Citations: 160
 
 **[Mean-field model for the density of states of jammed soft spheres](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.97.062157)**\
   Fernanda PC Benetti and Giorgio Parisi and Francesca Pietracaprina and Gabriele Sicuro\
@@ -62,7 +62,7 @@ title: "[Publications](https://scholar.google.it/citations?user=6IByG08AAAAJ&hl=
 
 **[Forward approximation as a mean-field approximation for the Anderson and many-body localization transitions](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.93.054201)**\
   Francesca Pietracaprina and Valentina Ros and Antonello Scardicchio\
-  *Physical Review B* — 2016 — Citations: 112
+  *Physical Review B* — 2016 — Citations: 113
 
 **[Localized systems coupled to small baths: From Anderson to Zeno](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.92.014203)**\
   David A Huse and Rahul Nandkishore and Francesca Pietracaprina and Valentina Ros and Antonello Scardicchio\
